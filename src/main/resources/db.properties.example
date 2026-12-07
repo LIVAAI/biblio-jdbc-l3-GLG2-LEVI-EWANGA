@@ -1,3 +1,7 @@
+# Copiez ce fichier vers src/main/resources/db.properties et adaptez les valeurs.
+# --- PostgreSQL ---
 db.url=jdbc:postgresql://localhost:5432/biblio_l3
-db.user=USER
-db.password=PASS_WORD
+# --- MySQL (à la place de PostgreSQL) ---
+# db.url=jdbc:mysql://localhost:3306/biblio_l3
+db.user=biblio
+db.password=biblio
